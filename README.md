@@ -1,7 +1,9 @@
 # Plumillon's Homebrew tap
 
 ```bash
-brew install --cask plumillon/tap/unswitch
+brew tap plumillon/tap
+brew trust plumillon/tap   # Homebrew 7 asks to trust a tap before using it
+brew install --cask unswitch
 ```
 
 | Cask | What it is |
